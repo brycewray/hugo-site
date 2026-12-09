@@ -27,6 +27,8 @@
 		"sourceMap" (cond hugo.IsDevelopment "linked" "none")
 		"target" (slice "chrome130" "edge130" "firefox132" "ios18.2" "safari18.2")
 	-}}
+	{{/*
+		NOTE: Following was needed with Pagefind 1.5.0, but became pointless after going to all-DuckDuckGo search 2026-12 due to Hugo 0.172.0 and pending major updates to Pagefind even if we wanted to keep using PF.
 	{{- $searchCSS := resources.Get "css/search-pf.css" | css.Build $cssOpts -}}
 	{{- $searchCSSNoJS := resources.Get "css/search-form.css" | css.Build $cssOpts -}}
 	{{- if hugo.IsProduction -}}
@@ -45,6 +47,7 @@
 			{{- end -}}
 		</noscript>
 	{{- end -}}
+	*/}}
 	{{- partial "head-imgs-css.html" . }}
 	{{- partial "head-css-oklch-post.html" . -}}
 	<noscript>
