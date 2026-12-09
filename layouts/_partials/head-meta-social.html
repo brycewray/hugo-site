@@ -14,10 +14,10 @@
 		<meta property="og:url" content="{{ site.BaseURL }}">
 	{{- else }}
 	{{/*  <title>{{ .Title }} | {{ site.Title }}</title>  */}}
-	 {{- if .Params.Description }}
-		<meta name="description" content="{{ .Params.Description }}">
-		<meta property="og:description" content="{{ .Params.Description }}">
-		<meta property="twitter:description" content="{{ .Params.Description }}">
+	 {{- if .Description }}
+		<meta name="description" content="{{ .Description }}">
+		<meta property="og:description" content="{{ .Description }}">
+		<meta property="twitter:description" content="{{ .Description }}">
 	 {{- else }}
 		<meta name="description" content="{{ site.Params.Description }}">
 		<meta name="og:description" content="{{ site.Params.Description }}">
