@@ -38,7 +38,6 @@ Inspired by "[Slash Pages](https://slashpages.net/)," of which I first learned i
 - [Chris Coyier](https://chriscoyier.net/)
 - [Chris McLeod](https://chrismcleod.dev/blog/)
 - [Chris O'Donnell](https://odonnellweb.com/pelican/)
-- [Christian Heilmann](https://christianheilmann.com/)
 - [Christian Selig](https://christianselig.com/)
 - [Clayton Errington](https://claytonerrington.com/blog/)
 - [Cory Dransfeldt](https://coryd.dev/)
@@ -71,7 +70,6 @@ Inspired by "[Slash Pages](https://slashpages.net/)," of which I first learned i
 
 ## J
 - [James Kerr](https://www.jameskerr.blog/)
-- [Jason Velazquez](https://fromjason.xyz/p/notebook/)
 - [Jeremy Keith](https://adactio.com/journal/)
 - [Jesse Duffield](https://jesseduffield.com/)
 - [Jim Nielsen](https://blog.jim-nielsen.com/)
